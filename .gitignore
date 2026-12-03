@@ -3,4 +3,7 @@ check.py
 __pycache__
 extra/
 
+*.csv
+*.xlsx
+
 py_spy-0.4.3-py2.py3-none-manylinux1_x86_64.manylinux_2_5_x86_64.whl
