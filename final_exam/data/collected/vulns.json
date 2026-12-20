@@ -1,0 +1,10 @@
+[
+  {
+    "cve": "CVE-2014-6271",
+    "found": true,
+    "cvss": 9.8,
+    "severity": "CRITICAL",
+    "title": "CVE-2014-6271",
+    "epss": null
+  }
+]

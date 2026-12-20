@@ -1,0 +1,55 @@
+{
+  "events": 94,
+  "by_type": {
+    "flow": 53,
+    "http": 28,
+    "dns": 10,
+    "alert": 3
+  },
+  "alerts": [
+    {
+      "ts": "2026-12-20T20:07:55.988124+0300",
+      "signature": "ET WEB_SERVER Possible CVE-2014-6271 Attempt in Headers",
+      "severity": 1,
+      "category": "Attempted Administrator Privilege Gain",
+      "src": "127.0.0.1",
+      "dst": "127.0.0.1",
+      "cve": [
+        "CVE-2014-6271"
+      ]
+    },
+    {
+      "ts": "2026-12-20T20:08:43.213500+0300",
+      "signature": "ET SCAN NETWORK Outgoing Masscan detected",
+      "severity": 3,
+      "category": "Detection of a Network Scan",
+      "src": "127.0.0.1",
+      "dst": "127.0.0.1",
+      "cve": []
+    },
+    {
+      "ts": "2026-12-20T20:08:43.213500+0300",
+      "signature": "ET SCAN NETWORK Incoming Masscan detected",
+      "severity": 3,
+      "category": "Detection of a Network Scan",
+      "src": "127.0.0.1",
+      "dst": "127.0.0.1",
+      "cve": []
+    }
+  ],
+  "ips": [
+    "100.20.100.155",
+    "64.233.161.153",
+    "8.47.69.0"
+  ],
+  "domains": [
+    "example.com",
+    "google-gruyere.appspot.com",
+    "neverssl.com",
+    "p2p-sto2.discovery.steamserver.net"
+  ],
+  "hashes": [],
+  "cves": [
+    "CVE-2014-6271"
+  ]
+}
